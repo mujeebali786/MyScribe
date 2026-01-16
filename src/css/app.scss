@@ -1,0 +1,307 @@
+// app global css in SCSS form
+.fs-18{
+    font-size: clamp(0.9375rem, 0.9028rem + 0.1852vw, 1.125rem);
+    // line-height: 28px;
+}
+.roboto-regular {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.bor {
+    border-bottom: 1px solid rgba(6, 31, 47, 0.5);
+}
+a {
+    text-decoration: none;
+}
+.fs-14 {
+    font-size: 14px;
+}
+
+.me-2 {
+    margin-right: .5rem !important;
+}
+.px-l{
+    padding-right: 0 !important;
+    padding-left: .25rem !important;
+}
+.px-r{
+    padding-right: .25rem !important;
+    padding-left: 0 !important;
+}
+.radius{
+    border-radius: 4px;
+    border: none;
+}
+.py-13{
+    padding: 13px 16px;
+}
+.flex-wrap{
+    flex-wrap: nowrap;
+}
+.d-ib{
+    display: inline-block;
+}
+.ml-30{
+    margin-left: 34px;
+    margin-top: 3px;
+}
+.fs-65{
+    font-size: clamp(1.875rem, 1.4699rem + 2.1605vw, 4.0625rem);
+}
+.fs-22{
+    font-size: clamp(1.1875rem, 1.1528rem + 0.1852vw, 1.375rem);
+    line-height: 34px;
+}
+.fs-24{
+    font-size: clamp(1.25rem, 1.2037rem + 0.2469vw, 1.5rem);
+}
+.lh-12{
+    line-height: 1.2;
+}
+.fs-28{
+    font-size: clamp(1.5rem, 1.4537rem + 0.2469vw, 1.75rem);
+}
+.txt-primary{
+    color: #cb6ce6 !important;
+}
+.border-1{
+    border: 1px solid #f8f9fa;
+}
+.fs-20 {
+    font-size: clamp(1.0625rem, 1.0278rem + 0.1852vw, 1.25rem);
+    line-height: 30px;
+}
+.q-btn .q-icon, .q-btn .q-spinner.q-btn {
+    font-size: 16px !important;
+    font-weight: bolder;
+}
+.text-muted{
+    color: rgba(33, 37, 41, 0.75);
+    font-size: 14px;
+}
+.py-80 {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.fs-48 {
+    font-size: clamp(1.5rem, 1.2222rem + 1.4815vw, 3rem);
+}
+// }
+.testimonial-card {
+    background: linear-gradient(90deg, #8c52ff, #cb6ce6) !important;
+    color: white !important;
+    border: none;
+    border-radius: 15px;
+    min-height: 305px;
+    -webkit-border-top-left-radius: 70px;
+    -webkit-border-bottom-right-radius: 70px;
+    -moz-border-radius-topleft: 70px;
+    -moz-border-radius-bottomright: 70px;
+    border-top-left-radius: 70px;
+    border-bottom-right-radius: 70px;
+}
+.slide {
+    border-radius: 15px;
+    -webkit-border-top-left-radius: 70px;
+    -webkit-border-bottom-right-radius: 70px;
+    -moz-border-radius-topleft: 70px;
+    -moz-border-radius-bottomright: 70px;
+    border-top-left-radius: 70px;
+    border-bottom-right-radius: 70px;
+    border: #cb6ce6 dashed 2px;
+    padding: 5px;
+}
+.icon-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    background-color: #8c52ff;
+    color: #fff;
+}
+.fs-72{
+    font-size: clamp(2.1875rem, 1.7593rem + 2.284vw, 4.5rem);
+}
+.lh-normal{
+    line-height: normal;
+}
+.icon-circle2 {
+    width: 135px;
+    height: 135px;
+    border-radius: 100%;
+    display: inline-block;
+}
+.bg-dots{
+    background: url(/src//assets//bg-dots.webp);
+}
+.border-6{
+    border-radius: 6px;
+}
+.nav-link:hover {
+    opacity: 0.6;
+    border-bottom: #8f53fd solid 3px;
+}
+.pricingTable {
+    background: #fff;
+    text-align: center;
+    padding: 0 0 35px;
+    box-shadow: 0 0 15px -2px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    border-radius: 10px;
+}
+.pricingTable .pricingTable-header {
+    color: #fff;
+    background-color: #5193F4;
+    padding: 25px 25px 60px;
+    margin: 0 -40px 35px;
+    border-radius: 0 0 50% 50% / 0 0 80% 80%;
+    position: relative;
+    z-index: 1;
+}
+.pricingTable .pricingTable-header:before {
+    content: '';
+    background-color: #091B2B;
+    border-radius: inherit;
+    position: absolute;
+    left: 35px;
+    right: 35px;
+    bottom: 35px;
+    top: 0;
+    z-index: -1;
+}
+.fs-40{
+    font-size: clamp(1.875rem, 1.7593rem + 0.6173vw, 2.5rem);
+}
+.fs-30{
+    font-size: clamp(1.5625rem, 1.5046rem + 0.3086vw, 1.875rem);
+}
+.fs-16 {
+    font-size: 16px;
+}
+.pricingTable .pricingTable-header.second {
+    background-color: #E3A93E;
+}
+@media (max-width: 1600px) {
+    .pad-0{
+        padding: 0px;
+    }
+}
+.bg-dots2{
+    background: url(/src/assets/bg-dots2.webp);
+}
+.box {
+    background: #FFF;
+    margin: 40px auto;
+    border-radius: 10px;
+    border-top: #E3A93E solid 20px;
+}
+.effect5:before, .effect5:after {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    bottom: 25px;
+    left: 10px;
+    width: 50%;
+    top: 80%;
+    max-width: 300px;
+    background: #777;
+    -webkit-box-shadow: 0 35px 20px #777;
+    -moz-box-shadow: 0 35px 20px #777;
+    box-shadow: 0 35px 20px #777;
+    -webkit-transform: rotate(-8deg);
+    -moz-transform: rotate(-8deg);
+    -o-transform: rotate(-8deg);
+    -ms-transform: rotate(-8deg);
+    transform: rotate(-8deg);
+}
+.effect5:after {
+    -webkit-transform: rotate(8deg);
+    -moz-transform: rotate(8deg);
+    -o-transform: rotate(8deg);
+    -ms-transform: rotate(8deg);
+    transform: rotate(8deg);
+    right: 10px;
+    left: auto;
+}
+.faq-bg::before {
+    width: 100%;
+    height: 925px;
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.faq-bg::before {
+    background: linear-gradient(90deg, #8c52ff, #cb6ce6) !important;
+    color: white !important;
+    border: none;
+}
+.q-expansion-item--expanded .q-item {
+    background: linear-gradient(90deg, #8c52ff, #cb6ce6) !important;
+    color: white !important;
+    border: none;
+}
+.px-20{
+    padding: 16px 20px;
+}
+.ex-border{
+    border: 1px solid #dee2e6;
+}
+.shadow-lg{
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175);;
+} 
+
+.fs-12{
+    font-size: 12px;
+}
+.ancher-logo{
+    height: 32px;
+    margin: 0 13px 0 13px;
+    width: 32px;
+    background: url(/src//assets/logo_48.png);
+    background-size: contain;
+}
+.fs-10{
+    font-size: 10px;
+}
+.rc-anchor-pt {
+    margin: 2px 11px 0 0;
+    padding-right: 2px;
+    position: absolute;
+    line-height: 0px;
+    // right: 7px;
+    text-align: right;
+    width: 276px;
+    // bottom: 7px;
+}
+.bg-ban{
+    background: url(/src/assets/bg-abstract.webp);
+}
+.color-108{
+    color: rgb(108 117 125);
+}
+.border-n:hover{
+    border-bottom: none;
+}
+.text-subtitle1 {
+    font-size: 1rem;
+    line-height: 1.75rem;
+    letter-spacing: .00937em;
+}
+.underline-none{
+    text-decoration-line: none;
+}
+.rounded {
+    border-radius: 30px;
+}
+.bg-gradient {
+    background: linear-gradient(to right, #d834f1 30%, #5e30ae) !important;
+}
+.custum-border {
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 30px;
+    border-color: #f3dfff;
+}
